@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block baslik %}Ana Sayfa{% endblock %}
+{% block ustsinif %}kapak{% endblock %}
+{% block kapak %}
+  <h1>TESS</h1>
+  <p class="acilim" lang="en">Technology, Engineering, Science Society</p>
+  <p>Merak eden, deneyen ve birlikte üreten öğrencilerin topluluğu.</p>
+  <a class="buton" href="{{ url_for('iletisim.index') }}">İletişim</a>
+{% endblock %}
+{% block icerik %}
+<section id="hakkinda">
+  <h2>Hakkımızda</h2>
+  <p>TESS; teknoloji, mühendislik ve bilime ilgi duyan öğrencileri bir araya getirir. Amacımız derste öğrendiklerimizi gerçek projelere dönüştürmek ve birbirimizden öğrenmek. Başlamak için uzman olman gerekmiyor, merakın yeterli.</p>
+  <p>Çalışmalarımızı küçük takımlarla yürütüyoruz. Her takım bir fikir seçiyor, araştırıyor, deniyor ve sonucunu topluluğa anlatıyor. Hata yapmak da sürecin bir parçası.</p>
+  <p>Hedefimiz üyelerimizin takım çalışması ve sunum becerisi kazanması, proje yarışmaları ile TÜBİTAK başvurularına birlikte hazırlanması ve mezun olmadan önce gösterebileceği işler üretmesi.</p>
+  <ul>
+    <li><b>Teknoloji</b> Yazılım, yapay zekâ ve web atölyeleri</li>
+    <li><b>Mühendislik</b> Elektronik ve robotik üzerine takım projeleri</li>
+    <li><b>Bilim</b> Araştırma sohbetleri, seminerler ve proje başvuruları</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Neler yapıyoruz</h2>
+  <!-- Fotoğraflarını static/img klasörüne foto1.jpg, foto2.jpg, foto3.jpg adıyla koy -->
+  <div class="galeri">
+    <div class="foto" style="background:url('/static/img/foto1.jpg') center/cover,linear-gradient(135deg,#2b35b8,#7b4de0)"><svg viewBox="0 0 80 72" aria-hidden="true"><rect x='14' y='12' width='52' height='36' rx='3'/><path d='M6 60h68l-8-12H14zM32 24l-7 6 7 6M48 24l7 6-7 6'/></svg>Teknoloji</div>
+    <div class="foto" style="background:url('/static/img/foto2.jpg') center/cover,linear-gradient(135deg,#a8430f,#d98a0b)"><svg viewBox="0 0 80 72" aria-hidden="true"><circle cx='40' cy='35' r='9'/><circle cx='40' cy='35' r='20'/><path d='M40 5v10M40 55v10M10 35h10M60 35h10M19 14l7 7M54 49l7 7M61 14l-7 7M26 49l-7 7'/></svg>Mühendislik</div>
+    <div class="foto" style="background:url('/static/img/foto3.jpg') center/cover,linear-gradient(135deg,#08636d,#12a37f)"><svg viewBox="0 0 80 72" aria-hidden="true"><path d='M30 8h20M34 8v20L17 58q-3 8 6 8h34q9 0 6-8L46 28V8M25 46h30'/><circle cx='36' cy='56' r='3'/><circle cx='47' cy='52' r='2'/></svg>Bilim</div>
+  </div>
+</section>
+{% endblock %}

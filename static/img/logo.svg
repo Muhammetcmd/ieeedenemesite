@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="TESS logosu">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141a5c"/><stop offset=".55" stop-color="#4b2fd6"/><stop offset="1" stop-color="#0b8f9c"/></linearGradient></defs>
+<rect width="400" height="400" rx="80" fill="url(#g)"/>
+<g fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round">
+<path stroke-width="22" d="M110 90H290M200 90V220"/>
+<path stroke-width="8" stroke="#8ff3e6" d="M110 90V150L145 185M290 90V150L255 185"/>
+<path stroke-width="14" d="M70 270H120M95 270V340M190 270H140V340H190M140 305H180M260 270H210V305H260V340H210M330 270H280V305H330V340H280"/>
+</g>
+<g fill="#8ff3e6"><circle cx="110" cy="90" r="20"/><circle cx="290" cy="90" r="20"/><circle cx="200" cy="220" r="20"/><circle cx="145" cy="185" r="12"/><circle cx="255" cy="185" r="12"/></g>
+</svg>

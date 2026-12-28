@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block baslik %}TESS{% endblock %} | TESS Topluluğu</title>
+  <link rel="icon" href="{{ url_for('static', filename='img/logo.svg') }}">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<header class="{% block ustsinif %}{% endblock %}">
+  <nav class="ust">
+    <img src="{{ url_for('static', filename='img/logo.svg') }}" alt="TESS logosu" width="56" height="56">
+    <a href="{{ url_for('ana.index') }}">Ana Sayfa</a>
+    <a href="{{ url_for('etkinlikler.index') }}">Etkinlikler</a>
+    <a href="{{ url_for('ekip.index') }}">Ekip</a>
+    <a href="{{ url_for('iletisim.index') }}">İletişim</a>
+  </nav>
+  {% block kapak %}{% endblock %}
+</header>
+{% block icerik %}{% endblock %}
+<footer>TESS Topluluğu</footer>
+</body>
+</html>

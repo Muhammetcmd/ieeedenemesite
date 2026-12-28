@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block baslik %}Ekip{% endblock %}
+{% block icerik %}
+<section id="ekip">
+  <h2>Ekip</h2>
+  <ul>
+  {% for baslik, metin in liste %}
+    <li><b>{{ baslik }}</b> {{ metin }}</li>
+  {% endfor %}
+  </ul>
+</section>
+{% endblock %}
